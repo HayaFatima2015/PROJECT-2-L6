@@ -1,0 +1,10 @@
+import turtle
+screen = turtle.Screen()
+screen.bgcolor("light yellow")
+
+t = turtle.Turtle
+
+for i in range(4):
+    t.forward(100)
+    t.right(50)
+turtle.done()
